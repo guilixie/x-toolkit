@@ -1,0 +1,63 @@
+{
+	"baseUrl": "https://api.example.com/v1",
+	"apis": [
+		{
+			"path": "/users",
+			"method": "get",
+			"description": "获取用户列表"
+		},
+		{
+			"path": "/users/:id",
+			"method": "get",
+			"description": "获取单个用户详情"
+		},
+		{
+			"path": "/users",
+			"method": "post",
+			"description": "创建新用户",
+			"headers": {
+				"Content-Type": "application/json"
+			}
+		},
+		{
+			"path": "/users/:id",
+			"method": "put",
+			"description": "更新用户信息",
+			"headers": {
+				"Content-Type": "application/json"
+			}
+		},
+		{
+			"path": "/users/:id",
+			"method": "delete",
+			"description": "删除用户"
+		},
+		{
+			"path": "/upload",
+			"method": "post",
+			"description": "文件上传接口",
+			"headers": {
+				"Content-Type": "multipart/form-data"
+			},
+			"isFileUpload": true
+		},
+		{
+			"path": "/auth/login",
+			"method": "post",
+			"description": "用户登录",
+			"headers": {
+				"Content-Type": "application/json"
+			}
+		},
+		{
+			"path": "/products",
+			"method": "get",
+			"description": "获取商品列表",
+			"queryParams": {
+				"page": "number",
+				"limit": "number",
+				"category": "string"
+			}
+		}
+	]
+}
